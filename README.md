@@ -1,4 +1,4 @@
-# Приложение «Личные заметки»
+# Приложение "Личные заметки"
 
 Веб-приложение для ведения личных заметок. Проект разработан с использованием актуального стека технологий: React 18, TypeScript, Zod, React Query и Vite.
 
@@ -20,8 +20,7 @@
 
 1. **Клонируйте репозиторий:**
    ```bash
-   git clone https://github.com/Rrom-Ka/
-DataInApplication.git
+   git clone https://github.com/Rrom-Ka/DataInApplication.git
    
 2. **Перейдите в папку:**
    ```bash
