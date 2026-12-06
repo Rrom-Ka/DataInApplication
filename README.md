@@ -26,28 +26,12 @@
    ```bash
    cd DataInApplication/
 
-3. **Установите зависимости**
-   ```bash
-   npm i
-
-4. **Запуск проекта в режиме разработки**
-   ```bash
-   npm run dev
-   
-5. **Финальная сборка**
-   ```bash
-   npm run build
-
-
-
-# Проект "Личные заметки"
-
-- [Клиентская часть](./client/README.md)
-- [Серверная часть](./server/README.md)
-
+3. **Установите зависимости из соответсnвующей папки client/, server/:** 
+   - [Клиентская часть](./client/README.md)
+   - [Серверная часть](./server/README.md)
 
 
 Пример отображения интерфейса приложения:
 - [Авторизация](./example/auth.jpg)
 - [Список заметок](./example/noteList.jpg)
-# DataInApplication
+
