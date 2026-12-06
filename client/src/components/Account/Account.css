@@ -1,0 +1,16 @@
+.account_container {
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.account__wrap {
+    display: flex;
+    justify-content: space-between;
+    gap: 32px;
+    margin: 0 auto;
+    max-width: 70%;
+}
+
+.account__wrap-top {
+    margin-bottom: 20px;
+}
