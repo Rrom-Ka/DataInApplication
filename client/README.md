@@ -14,6 +14,12 @@
     npm run dev
 ```
 
+Продакшин сборка:
+
+```shell
+    npm run build
+```
+
 ## Компоненты
 
 - [UserView](./src/components/UserView/UserView.tsx) - компонент отображения информации пользователя
